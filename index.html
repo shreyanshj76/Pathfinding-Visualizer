@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pathfinding Visualizer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Pathfinding Visualizer</h1>
+        <p>Explore how pathfinding algorithms work visually.</p>
+    </header>
+
+    <main>
+
+        <section class="controls">
+            <h2>Algorithm Controls</h2>
+            <p>Our algorithm controls will appear here.</p>
+        </section>
+
+        <section class="visualizer">
+
+            <h2>Pathfinding Grid</h2>
+
+            <div class="legend">
+
+                <div class="legend-item">
+                    <span class="legend-box start-node"></span>
+                    Start Node
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-box end-node"></span>
+                    End Node
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-box wall-node"></span>
+                    Wall
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-box empty-node"></span>
+                    Unvisited Node
+                </div>
+
+            </div>
+
+            <div id="grid"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/grid.js"></script>
+
+</body>
+</html>

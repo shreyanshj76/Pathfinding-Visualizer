@@ -1,0 +1,148 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #1e293b;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Main Layout */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* Controls Section */
+
+.controls {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Visualizer Section */
+
+.visualizer {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 300px;
+    border: 1px solid #e2e8f0;
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+/* Grid Legend */
+
+.legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.legend-box {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 3px;
+}
+
+/* Different Node Types */
+
+.start-node {
+    background-color: #22c55e;
+}
+
+.end-node {
+    background-color: #ef4444;
+}
+
+.wall-node {
+    background-color: #334155;
+}
+
+.empty-node {
+    background-color: white;
+}
+
+/* Grid Container */
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(50, 1fr);
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border: 1px solid #cbd5e1;
+}
+
+/* Individual Grid Cells */
+
+.node {
+    aspect-ratio: 1 / 1;
+    border: 1px solid #e2e8f0;
+    background-color: white;
+    cursor: pointer;
+}
+
+.node:hover {
+    background-color: #dbeafe;
+}
+
+/* Start and End Cells */
+
+.node.start {
+    background-color: #22c55e;
+}
+
+.node.end {
+    background-color: #ef4444;
+}
+
+/* Wall Cells */
+
+.node.wall {
+    background-color: #334155;
+}
